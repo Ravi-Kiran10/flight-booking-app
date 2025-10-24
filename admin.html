@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | JetSetGo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-body">
+
+    <div class="admin-layout">
+        <aside class="admin-sidebar">
+            <div class="admin-logo">
+                <a href="admin.html">JetSetGo ✈️ <span>Admin</span></a>
+            </div>
+            <nav class="admin-nav">
+                <a href="#" class="admin-nav-link active" data-tab="dashboard">📊 Dashboard</a>
+                <a href="#" class="admin-nav-link" data-tab="flights">🛫 Manage Flights</a>
+                <a href="#" class="admin-nav-link" data-tab="bookings">🎫 Manage Bookings</a>
+                <a href="#" class="admin-nav-link" data-tab="users">👥 Manage Users</a>
+                <a href="#" class="admin-nav-link" data-tab="reports">📈 Reports</a>
+                <a href="index.html" class="admin-nav-link-bottom">↩️ Back to Main Site</a>
+            </nav>
+        </aside>
+
+        <main class="admin-main">
+            <header class="admin-header">
+                <h2>Admin Panel</h2>
+                <div class="admin-user-info">
+                    <span>Welcome, <strong>Admin</strong></span>
+                    <a href="#">Logout</a>
+                </div>
+            </header>
+
+            <section class="admin-content-panes">
+
+                <div id="dashboard-content" class="admin-tab-content active">
+                    <h3>At a Glance</h3>
+                    <div class="admin-stat-cards">
+                        <div class="stat-card">
+                            <h4>Total Revenue</h4>
+                            <p>$12,450.00</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Bookings (24h)</h4>
+                            <p>15</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>New Users</h4>
+                            <p>32</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Active Flights</h4>
+                            <p>88</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="flights-content" class="admin-tab-content">
+                    <h3>Manage Flights</h3>
+                    <form id="add-flight-form" class="card-style" style="margin-bottom: 2rem;">
+                        <h4>Add New Flight</h4>
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label>Flight No.</label>
+                                <input type="text" placeholder="e.g., BA 247">
+                            </div>
+                            <div class="form-group">
+                                <label>Airline</label>
+                                <input type="text" placeholder="e.g., British Airways">
+                            </div>
+                        </div>
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label>From (Airport)</label>
+                                <input type="text" placeholder="e.g., JFK">
+                            </div>
+                            <div class="form-group">
+                                <label>To (Airport)</label>
+                                <input type="text" placeholder="e.g., LHR">
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn-condensed">Add Flight</button>
+                    </form>
+
+                    <table class="admin-table card-style">
+                        <thead>
+                            <tr>
+                                <th>Flight No.</th>
+                                <th>Airline</th>
+                                <th>From</th>
+                                <th>To</th>
+                                <th>Departure</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>BA 246</td>
+                                <td>British Airways</td>
+                                <td>JFK</td>
+                                <td>LHR</td>
+                                <td>Tue, 28 Nov • 08:15 PM</td>
+                                <td><button class="btn-edit">Edit</button> <button class="btn-delete">Delete</button></td>
+                            </tr>
+                            <tr>
+                                <td>DL 123</td>
+                                <td>Delta Airlines</td>
+                                <td>JFK</td>
+                                <td>LHR</td>
+                                <td>Tue, 28 Nov • 10:30 AM</td>
+                                <td><button class="btn-edit">Edit</button> <button class="btn-delete">Delete</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="bookings-content" class="admin-tab-content">
+                    <h3>Manage Bookings</h3>
+                    <table class="admin-table card-style">
+                        <thead>
+                            <tr>
+                                <th>PNR</th>
+                                <th>Passenger</th>
+                                <th>Flight</th>
+                                <th>Date</th>
+                                <th>Total</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>XYZ123</td>
+                                <td>John Doe</td>
+                                <td>BA 246</td>
+                                <td>28 Nov 2025</td>
+                                <td>$495.00</td>
+                                <td><button class="btn-edit">View</button> <button class="btn-delete">Cancel</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="users-content" class="admin-tab-content">
+                    <h3>Manage Users</h3>
+                    <table class="admin-table card-style">
+                        <thead>
+                            <tr>
+                                <th>User ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Member Since</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>U-001</td>
+                                <td>John Doe</td>
+                                <td>john.doe@example.com</td>
+                                <td>24 Oct 2025</td>
+                                <td><button class="btn-edit">Edit</button> <button class="btn-delete">Delete</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="reports-content" class="admin-tab-content">
+                    <h3>Reports</h3>
+                    <p>Analytics and reports will be displayed here.</p>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

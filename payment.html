@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment | JetSetGo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">JetSetGo ✈️</a>
+            <ul class="nav-links">
+                <li><a href="index.html#deals">Deals</a></li>
+                <li><a href="dashboard.html">My Dashboard</a></li>
+                <li><a href="#">Manage Booking</a></li>
+                <li><a href="#">Sign In</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="page-title">Complete Your Payment</h1>
+        
+        <div class="details-layout"> <section class="flight-details-main">
+                <div class="card-style payment-container">
+                    
+                    <div class="payment-tabs">
+                        <button class="payment-tab-btn active" data-tab="credit-card">
+                            💳 Credit/Debit Card
+                        </button>
+                        <button class="payment-tab-btn" data-tab="upi">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/UPI-Logo-vector.svg" alt="UPI Logo" class="upi-logo"> UPI
+                        </button>
+                        <button class="payment-tab-btn" data-tab="net-banking">
+                            🏦 Net Banking
+                        </button>
+                    </div>
+
+                    <form id="payment-form" action="confirmation.html" method="GET">
+                        
+                        <div id="credit-card" class="payment-tab-content active">
+                            <h3>Enter Card Details</h3>
+                            <div class="form-group">
+                                <label for="card-number">Card Number</label>
+                                <input type="text" id="card-number" placeholder="XXXX XXXX XXXX XXXX" required>
+                            </div>
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="expiry-date">Expiry Date</label>
+                                    <input type="text" id="expiry-date" placeholder="MM / YY" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cvv">CVV</label>
+                                    <input type="text" id="cvv" placeholder="XXX" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="card-holder">Cardholder Name</label>
+                                <input type="text" id="card-holder" placeholder="e.g., John Doe" required>
+                            </div>
+                        </div>
+
+                        <div id="upi" class="payment-tab-content">
+                            <h3>Enter UPI ID</h3>
+                            <div class="form-group">
+                                <label for="upi-id">UPI ID</label>
+                                <input type="text" id="upi-id" placeholder="yourname@bank">
+                            </div>
+                            <p class="text-center-divider">OR</p>
+                            <div class="text-center">
+                                <p>Scan the QR Code</p>
+                                <div class="qr-code-placeholder">[Image of a sample QR code]</div> 
+                            </div>
+                        </div>
+
+                        <div id="net-banking" class="payment-tab-content">
+                            <h3>Select Your Bank</h3>
+                            <div class="form-group">
+                                <label for="bank-select">Popular Banks</label>
+                                <select id="bank-select">
+                                    <option value="">-- Select Bank --</option>
+                                    <option value="sbi">State Bank of India</option>
+                                    <option value="hdfc">HDFC Bank</option>
+                                    <option value="icici">ICICI Bank</option>
+                                    <option value="axis">Axis Bank</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <p id="payment-error" class="error-message" style="text-align: left;"></p>
+                        
+                        <button type="submit" class="btn-proceed" id="confirm-pay-btn">
+                            Confirm & Pay $495.00
+                        </button>
+                        <div class="security-info">
+                            🔒 Your payment is secured. All transactions are encrypted.
+                        </div>
+
+                    </form>
+                </div>
+            </section>
+
+            <aside class="booking-summary-sidebar card-style">
+                <h3>Booking Summary</h3>
+                <div class="summary-flight">
+                    <strong>New York (JFK) → London (LHR)</strong>
+                    <small>1 Passenger • Economy</small>
+                </div>
+                
+                <h4>Fare Breakdown</h4>
+                <div class="fare-line">
+                    <span>Base Fare (1 Adult)</span>
+                    <span>$410.00</span>
+                </div>
+                <div classs="fare-line">
+                    <span>Taxes & Fees</span>
+                    <span>$85.00</span>
+                </div>
+                <div class="fare-line total">
+                    <span>Total Price</span>
+                    <span>$495.00</span>
+                </div>
+                <hr style="margin: 1.5rem 0 1rem 0; border: 0; border-top: 1px solid #eee;">
+                <div class="summary-flight">
+                    <strong>Passenger:</strong>
+                    <small>Mr. John Doe</small>
+                    <small>john.doe@example.com</small>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 JetSetGo. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

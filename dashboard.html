@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard | JetSetGo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">JetSetGo ✈️</a>
+            <ul class="nav-links">
+                <li><a href="index.html#deals">Deals</a></li>
+                <li><a href="dashboard.html">My Dashboard</a></li>
+                <li><a href="#">Manage Booking</a></li>
+                <li><a href="#">Sign Out</a></li> </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="page-title">My Dashboard</h1>
+
+        <div class="dashboard-layout">
+            <aside class="dashboard-sidebar">
+                <nav class="dashboard-nav">
+                    <a href="#" class="dashboard-nav-link active" data-tab="bookings">
+                        ✈️ My Bookings
+                    </a>
+                    <a href="#" class="dashboard-nav-link" data-tab="settings">
+                        ⚙️ Account Settings
+                    </a>
+                    <a href="#" class="dashboard-nav-link" data-tab="payment-history">
+                        💰 Payment History
+                    </a>
+                    <a href="#" class="dashboard-nav-link" data-tab="wishlist">
+                        🌍 Saved Destinations
+                    </a>
+                </nav>
+            </aside>
+
+            <section class="dashboard-content">
+                
+                <div id="bookings-content" class="dashboard-tab-content active">
+                    <h2>My Bookings</h2>
+                    
+                    <h3>Upcoming Flights</h3>
+                    <article class="booking-card">
+                        <div class="booking-card-header">
+                            <strong>New York (JFK) → London (LHR)</strong>
+                            <span class="booking-pnr">PNR: XYZ123</span>
+                        </div>
+                        <div class="booking-card-body">
+                            <p><strong>Date:</strong> Tue, 28 Nov 2025</p>
+                            <p><strong>Flight:</strong> British Airways, BA 246</p>
+                            <p><strong>Passenger:</strong> Mr. John Doe</p>
+                        </div>
+                        <div class="booking-actions">
+                            <button class="btn-manage">Manage</button>
+                            <button class="btn-cancel">Cancel</button>
+                            <button class="btn-reschedule">Reschedule</button>
+                        </div>
+                    </article>
+                    
+                    <h3>Past Flights</h3>
+                    <article class="booking-card past">
+                        <div class="booking-card-header">
+                            <strong>San Francisco (SFO) → Paris (CDG)</strong>
+                            <span class="booking-pnr">PNR: QRS456</span>
+                        </div>
+                        <div class="booking-card-body">
+                            <p><strong>Date:</strong> Fri, 10 Jun 2025</p>
+                            <p><strong>Flight:</strong> Air France, AF 083</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div id="settings-content" class="dashboard-tab-content">
+                    <h2>Account Settings</h2>
+                    <form id="profile-form" class="card-style" style="padding: 2rem;">
+                        <h3>Update Profile</h3>
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="profile-name">Full Name</label>
+                                <input type="text" id="profile-name" value="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="profile-email">Email Address</label>
+                                <input type="email" id="profile-email" value="john.doe@example.com">
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn-condensed">Save Changes</button>
+                        
+                        <hr class="form-divider">
+
+                        <h3>Change Password</h3>
+                        <div class="form-group">
+                            <label for="current-password">Current Password</label>
+                            <input type="password" id="current-password">
+                        </div>
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="new-password">New Password</label>
+                                <input type="password" id="new-password">
+                            </div>
+                            <div class="form-group">
+                                <label for="confirm-password">Confirm New Password</label>
+                                <input type="password" id="confirm-password">
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn-condensed">Update Password</button>
+                    </form>
+                </div>
+
+                <div id="payment-history-content" class="dashboard-tab-content">
+                    <h2>Payment History</h2>
+                    <table class="payment-table card-style">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Description</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>24 Oct 2025</td>
+                                <td>Flight Booking: JFK → LHR</td>
+                                <td>$495.00</td>
+                                <td class="status-completed">Completed</td>
+                            </tr>
+                            <tr>
+                                <td>15 May 2025</td>
+                                <td>Flight Booking: SFO → CDG</td>
+                                <td>$620.00</td>
+                                <td class="status-completed">Completed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="wishlist-content" class="dashboard-tab-content">
+                    <h2>Saved Destinations</h2>
+                    <p>You haven't saved any destinations yet.</p>
+                    </div>
+
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 JetSetGo. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

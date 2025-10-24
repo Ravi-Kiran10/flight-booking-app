@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JetSetGo | Book Your Next Flight</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">JetSetGo ✈️</a>
+            <ul class="nav-links">
+                <li><a href="#deals">Deals</a></li>
+                <li><a href="#">Manage Booking</a></li>
+                <li><a href="#">Sign In</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <div class="hero-content">
+            <h1>Book Your Flight With Ease</h1>
+            <p>Your next adventure is just a click away.</p>
+            
+            <form id="search-form" class="search-form">
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <input type="radio" id="round-trip" name="trip-type" value="round-trip" checked>
+                        <label for="round-trip">Round-trip</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="radio" id="one-way" name="trip-type" value="one-way">
+                        <label for="one-way">One-way</label>
+                    </div>
+                </div>
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="from">From</label>
+                        <input type="text" id="from" placeholder="e.g., New York (JFK)" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="to">To</label>
+                        <input type="text" id="to" placeholder="e.g., London (LHR)" required>
+                    </div>
+                </div>
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="depart-date">Depart</label>
+                        <input type="date" id="depart-date" required>
+                    </div>
+                    <div class="form-group" id="return-date-group">
+                        <label for="return-date">Return</label>
+                        <input type="date" id="return-date">
+                    </div>
+                </div>
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="passengers">Passengers</label>
+                        <input type="number" id="passengers" min="1" max="9" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="submit-btn">Search Flights</button>
+                    </div>
+                </div>
+                <p id="error-message" class="error-message"></p>
+            </form>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="destinations" class="home-section">
+            <h2>✈️ Top Destinations</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760c0341?w=600&q=80" alt="Paris">
+                    <div class="card-content">
+                        <h3>Paris, France</h3>
+                        <p>From $499</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?w=600&q=80" alt="Tokyo">
+                    <div class="card-content">
+                        <h3>Tokyo, Japan</h3>
+                        <p>From $799</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1500916434205-0c862531d8c0?w=600&q=80" alt="Sydney">
+                    <div class="card-content">
+                        <h3>Sydney, Australia</h3>
+                        <p>From $899</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="deals" class="home-section">
+            <h2>💸 Deals & Offers</h2>
+            <div class="card-container">
+                <div class="card deal-card">
+                    <div class="card-content">
+                        <h3>Summer Sale</h3>
+                        <p>Get 20% off all flights to Europe. Use code: <strong>SUMMER20</strong></p>
+                        <a href="#" class="btn-deal">Book Now</a>
+                    </div>
+                </div>
+                <div class="card deal-card">
+                    <div class="card-content">
+                        <h3>First-Time Booker</h3>
+                        <p>Get $50 flat off your first booking with us. Use code: <strong>NEW50</strong></p>
+                        <a href="#" class="btn-deal">Register</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 JetSetGo. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

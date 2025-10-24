@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmed | JetSetGo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">JetSetGo ✈️</a>
+            <ul class="nav-links">
+                <li><a href="index.html#deals">Deals</a></li>
+                <li><a href="dashboard.html">My Dashboard</a></li>
+                <li><a href="#">Manage Booking</a></li>
+                <li><a href="#">Sign In</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="confirmation-container">
+            <div class="confirmation-icon">
+                ✅ </div>
+            <h1 class="confirmation-title">Booking Successful!</h1>
+            <p class="confirmation-subtitle">
+                Your e-ticket has been sent to <strong>john.doe@example.com</strong>
+            </p>
+
+            <div class="confirmation-details card-style">
+                <h3>Your Itinerary</h3>
+                
+                <div class="booking-info-row">
+                    <div class="info-block">
+                        <small>PNR Number</small>
+                        <strong>XYZ123</strong>
+                    </div>
+                    <div class="info-block">
+                        <small>Flight</small>
+                        <strong>BA 246</strong>
+                    </div>
+                    <div class="info-block">
+                        <small>Passenger</small>
+                        <strong>Mr. John Doe</strong>
+                    </div>
+                </div>
+
+                <hr class="form-divider">
+
+                <div class="flight-itinerary-simple">
+                    <div class="itinerary-leg">
+                        <strong>New York (JFK)</strong>
+                        <small>Tue, 28 Nov 2025 • 08:15 PM</small>
+                    </div>
+                    <div class="itinerary-arrow">
+                        →
+                    </div>
+                    <div class="itinerary-leg">
+                        <strong>London (LHR)</strong>
+                        <small>Wed, 29 Nov 2025 • 11:30 AM</small>
+                    </div>
+                </div>
+
+                <div class="confirmation-actions">
+                    <a href="#" class="btn-download">Download E-Ticket (PDF)</a>
+                    <a href="dashboard.html" class="btn-manage">Go to My Bookings</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 JetSetGo. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

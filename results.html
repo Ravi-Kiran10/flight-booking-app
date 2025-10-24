@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results | JetSetGo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">JetSetGo ✈️</a>
+            <ul class="nav-links">
+                <li><a href="index.html#deals">Deals</a></li>
+                <li><a href="#">Manage Booking</a></li>
+                <li><a href="#">Sign In</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="search-bar-condensed">
+        <div class="container">
+            <form id="search-form-condensed" class="search-form-condensed">
+                <div class="form-group">
+                    <input type="text" id="from-condensed" value="New York (JFK)" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="to-condensed" value="London (LHR)" required>
+                </div>
+                <div class="form-group">
+                    <input type="date" id="depart-date-condensed" required>
+                </div>
+                <div class="form-group" id="return-date-group-condensed">
+                    <input type="date" id="return-date-condensed">
+                </div>
+                <div class="form-group">
+                    <input type="number" id="passengers-condensed" value="1" min="1" required>
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="submit-btn-condensed">Modify</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <main class="container results-layout">
+
+        <aside class="filters-sidebar">
+            <h4>Filters</h4>
+
+            <div class="filter-group">
+                <h5>Stops</h5>
+                <div class="filter-option">
+                    <input type="checkbox" id="stop-0" name="stops" value="0">
+                    <label for="stop-0">Non-stop</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="stop-1" name="stops" value="1">
+                    <label for="stop-1">1 stop</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="stop-2" name="stops" value="2+">
+                    <label for="stop-2">2+ stops</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h5>Price Range</h5>
+                <label for="price-range">Max Price: $1500</label>
+                <input type="range" id="price-range" min="200" max="3000" value="1500">
+            </div>
+
+            <div class="filter-group">
+                <h5>Airlines</h5>
+                <div class="filter-option">
+                    <input type="checkbox" id="airline-1" name="airline" value="Delta">
+                    <label for="airline-1">Delta Airlines</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="airline-2" name="airline" value="United">
+                    <label for="airline-2">United Airlines</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="airline-3" name="airline" value="British">
+                    <label for="airline-3">British Airways</label>
+                </div>
+            </div>
+        </aside>
+
+        <section class="results-content">
+            <div class="sort-options">
+                <strong>Sort by:</strong>
+                <button class="sort-btn active">Lowest Price</button>
+                <button class="sort-btn">Shortest Duration</button>
+                <button class="sort-btn">Earliest Departure</button>
+            </div>
+
+            <div id="flight-results-container">
+                <article class="flight-card">
+                    <div class="card-section airline-details">
+                        <img src="https://logo.clearbit.com/delta.com" alt="Delta Logo" class="airline-logo">
+                        <strong>Delta Airlines</strong>
+                        <small>DL 123</small>
+                    </div>
+                    <div class="card-section timing-details">
+                        <div class="time-block">
+                            <strong>10:30 AM</strong>
+                            <small>JFK</small>
+                        </div>
+                        <div class="duration-block">
+                            <small>7h 30m</small>
+                            <div class="line"></div>
+                            <small>Non-stop</small>
+                        </div>
+                        <div class="time-block">
+                            <strong>10:00 PM</strong>
+                            <small>LHR</small>
+                        </div>
+                    </div>
+                    <div class="card-section price-details">
+                        <h2>$580</h2>
+                        <small>per adult</small>
+                        <a href="details.html" class="btn-select-flight">Select</a>
+                    </div>
+                </article>
+
+                <article class="flight-card">
+                    <div class="card-section airline-details">
+                        <img src="https://logo.clearbit.com/ba.com" alt="British Airways Logo" class="airline-logo">
+                        <strong>British Airways</strong>
+                        <small>BA 246</small>
+                    </div>
+                    <div class="card-section timing-details">
+                        <div class="time-block">
+                            <strong>08:15 PM</strong>
+                            <small>JFK</small>
+                        </div>
+                        <div class="duration-block">
+                            <small>9h 15m</small>
+                            <div class="line"></div>
+                            <small>1 stop (BOS)</small>
+                        </div>
+                        <div class="time-block">
+                            <strong>11:30 AM</strong>
+                            <small>LHR</small>
+                        </div>
+                    </div>
+                    <div class="card-section price-details">
+                        <h2>$495</h2>
+                        <small>per adult</small>
+                        <a href="details.html" class="btn-select-flight">Select</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 JetSetGo. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

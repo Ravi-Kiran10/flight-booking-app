@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About & Support | JetSetGo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">JetSetGo ✈️</a>
+            <ul class="nav-links">
+                <li><a href="index.html#deals">Deals</a></li>
+                <li><a href="dashboard.html">My Dashboard</a></li>
+                <li><a href="#">Manage Booking</a></li>
+                <li><a href="#">Sign In</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="page-title">About & Customer Support</h1>
+        
+        <div class="static-layout">
+
+            <section class="static-main-content card-style">
+                <h2>About JetSetGo</h2>
+                <p>Welcome to JetSetGo, your number one source for booking flights hassle-free. We're dedicated to giving you the very best of flight deals, with a focus on reliability, customer service, and uniqueness.</p>
+                <p>Founded in 2025, JetSetGo has come a long way from its beginnings. We now serve customers all over the world and are thrilled to be a part of the fair-trade wing of the travel industry.</p>
+                
+                <hr class="form-divider">
+
+                <h2>Contact Us</h2>
+                <p>Have questions? We're here to help. Fill out the form below or use our 24/7 chat support.</p>
+                
+                <form id="contact-form" class="card-style" style="padding: 0; box-shadow: none; border: none;">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Your Email</label>
+                            <input type="email" id="contact-email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-subject">Subject</label>
+                        <input type="text" id="contact-subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn-condensed">Send Message</button>
+                    <p id="contact-success" class="success-message"></p>
+                </form>
+
+            </section>
+
+            <aside class="static-sidebar card-style">
+                <h3>Frequently Asked Questions (FAQ)</h3>
+                
+                <div class="faq-item">
+                    <details>
+                        <summary>How do I cancel my booking?</summary>
+                        <p>You can cancel your booking from the "My Bookings" section in your dashboard. Please note that cancellation fees may apply based on the airline's policy.</p>
+                    </details>
+                </div>
+
+                <div class="faq-item">
+                    <details>
+                        <summary>Can I change my flight dates?</summary>
+                        <p>Yes, you can reschedule your flight from the "My Bookings" section. A rescheduling fee and any fare difference will be applicable.</p>
+                    </details>
+                </div>
+
+                <div class="faq-item">
+                    <details>
+                        <summary>What baggage is included?</summary>
+                        <p>Baggage allowance varies by airline and fare type. You can find the exact details for your flight on the "Flight Details" page before booking and in your confirmation email.</p>
+                    </details>
+                </div>
+
+                <div class="faq-item">
+                    <details>
+                        <summary>How do I get my e-ticket?</summary>
+                        <p>Your e-ticket is sent to your registered email address immediately after successful payment. You can also download it from the "My Bookings" section.</p>
+                    </details>
+                </div>
+
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-links">
+            <a href="about.html">About Us</a>
+            <a href="#">Careers</a>
+            <a href="about.html">Customer Support</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+        </div>
+        <p>&copy; 2025 JetSetGo. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
